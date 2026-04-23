@@ -1,4 +1,4 @@
-# Smart Campus Sensor & Room Management API
+# Smart Campus Sensor and Room Management API
 
 **Module:** 5COSC022W Client-Server Architectures  
 **Student:** Isuri Alwis  
@@ -56,13 +56,13 @@ ________________________________________________________________________________
 git clone https://github.com/Alwis777/SmartCampusAPI.git
 ```
 
-2. Open the project in NetBeans via **File → Open Project**
+2. Open the project in NetBeans via **File -> Open Project**
 
-3. In NetBeans, go to **Tools → Servers** and add your Apache Tomcat 9 installation if not already configured
+3. In NetBeans, go to **Tools -> Servers** and add your Apache Tomcat 9 installation if not already configured
 
-4. Right-click the project → **Clean and Build** — wait for `BUILD SUCCESS`
+4. Right-click the project -> **Clean and Build** - wait for `BUILD SUCCESS`
 
-5. Right-click the project → **Run** — Tomcat will start and deploy the application
+5. Right-click the project -> **Run** - Tomcat will start and deploy the application
 
 6. The API is now live at:
 ```
